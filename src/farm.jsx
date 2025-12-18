@@ -8,6 +8,7 @@ const Farm=(props)=>{
             <h1>Animals:{props.animals}</h1>
             <h1>type:{props.type}</h1>
             <h1>crops:{props.crops}</h1>
+            <h1>fyhgfggf</h1>
         </div>
     )  
 }
